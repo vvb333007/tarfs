@@ -43,7 +43,7 @@
 
 #define CONFIG_TARFS_COUNTERS 1         /*!< Support runtime stats */
 //#define CONFIG_TARFS_BIG_ENDIAN 1     /*!< Set to 1 on big-endian architectures */
-//#define CONFIG_TARFS_HAVE_STATVFS_H 1 /*!< If platform provides its own sys/statvfs.h, this macro shuould be uncommented */
+#define CONFIG_TARFS_HAVE_STATVFS_H 1 /*!< If platform provides its own sys/statvfs.h, this macro shuould be uncommented */
 
 /* tarsum utility settings, please do not change */
 #ifdef TARSUM_BUILD
